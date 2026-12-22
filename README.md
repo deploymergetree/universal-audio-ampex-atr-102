@@ -62,3 +62,4 @@ Adopt a fixed gain staging habit from day one: pick an input level that gives yo
 Universal Audio and Ampex ATR 102 are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by Universal Audio. Plugin behavior and available controls may change between releases.
 
 <!-- m:9ca3b1f81c -->
+
